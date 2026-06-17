@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarsTree — Zasiej przyszłość na Marsie</title>
+  <meta name="description" content="MarsTree to autonomiczna technologia, która zamienia martwy marsjański grunt w żywy ekosystem — produkując tlen, pochłaniając CO₂ i napędzając pierwsze zielone kolonie ludzkości." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23B84A3A'/><path d='M50 78V40m0 0l-12-12m12 12l12-12m-12 26l-9-9m9 9l9-9' stroke='%231A1A1A' stroke-width='5' fill='none' stroke-linecap='round'/></svg>" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="brand" aria-label="MarsTree — strona główna">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="34" height="34">
+            <circle cx="50" cy="50" r="47" fill="var(--mars-red)" />
+            <path d="M50 84V44m0 0L34 28m16 16l16-16M50 60l-12-12m12 12l12-12"
+                  stroke="var(--space-black)" stroke-width="5" fill="none"
+                  stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand__name">Mars<span>Tree</span></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Nawigacja główna">
+        <a href="#idea">Idea</a>
+        <a href="#advantage">Przewaga</a>
+        <a href="#mission">Misja</a>
+        <a href="#campaign">Kampania</a>
+        <a href="#community">Społeczność</a>
+        <a href="#join" class="btn btn--small">Dołącz</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__copy reveal">
+        <span class="eyebrow">MARS TREE</span>
+        <h1>Zasiej przyszłość<br />na Marsie.</h1>
+        <p class="hero__lead">Jeden oddech bliżej nowego świata. Przekształcamy czerwoną pustynię
+          w planetę, na której można oddychać.</p>
+        <div class="hero__actions">
+          <a href="#join" class="btn btn--primary">Zostań Pionierem Marsa</a>
+          <a href="#idea" class="btn btn--ghost">Zobacz, jak to działa</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>1000+</strong><span>aktywnych jednostek</span></div>
+          <div><strong>+15%</strong><span>produkcji tlenu</span></div>
+          <div><strong>O₂ + CO₂</strong><span>w jednym drzewie</span></div>
+        </div>
+      </div>
+
+      <div class="hero__art reveal">
+        <div class="logo-stage">
+          <img src="assets/marstree-logo.jpeg"
+               alt="Logo MarsTree — drzewo z paneli słonecznych i turbin wiatrowych na powierzchni Marsa"
+               class="hero__logo" width="424" height="430" />
+        </div>
+      </div>
+    </div>
+    <a href="#idea" class="scroll-hint" aria-label="Przewiń w dół">↓</a>
+  </section>
+
+  <!-- ============ BIG IDEA ============ -->
+  <section class="section" id="idea">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Big Idea</span>
+        <h2>Od czerwonej pustyni<br />do zielonej planety.</h2>
+      </div>
+      <p class="lead reveal">MarsTree to technologia, która zamienia martwy grunt w żywy ekosystem —
+        produkując tlen, pochłaniając CO₂ i tworząc fundamenty pod pierwsze zielone kolonie ludzkości.</p>
+
+      <div class="idea-grid">
+        <article class="idea-card reveal">
+          <div class="idea-card__icon">🌬️</div>
+          <h3>Produkuje tlen</h3>
+          <p>Każda jednostka aktywnie wytwarza O₂ — pierwszy krok do atmosfery, którą da się oddychać.</p>
+        </article>
+        <article class="idea-card reveal">
+          <div class="idea-card__icon">🍃</div>
+          <h3>Pochłania CO₂</h3>
+          <p>Drzewo oczyszcza otoczenie, jednocześnie zamykając obieg węgla w nowym ekosystemie.</p>
+        </article>
+        <article class="idea-card reveal">
+          <div class="idea-card__icon">☀️</div>
+          <h3>Zasila się słońcem</h3>
+          <p>Panele w koronie napędzają całą jednostkę. Zero paliwa, pełna autonomia przez lata.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO SHOWCASE ============ -->
+  <section class="section section--soft" id="showcase">
+    <div class="container">
+      <div class="section__head section__head--center reveal">
+        <span class="kicker">Zobacz w akcji</span>
+        <h2>MarsTree ożywia czerwoną planetę.</h2>
+        <p class="lead">Od martwego gruntu do pierwszego oddechu — zobacz, jak jedna jednostka
+          zmienia krajobraz Marsa.</p>
+      </div>
+
+      <div class="video-frame reveal">
+        <video class="video" controls playsinline muted loop autoplay preload="metadata"
+               poster="assets/marstree-poster.jpg">
+          <source src="assets/marstree.mp4" type="video/mp4" />
+          Twoja przeglądarka nie obsługuje odtwarzania wideo.
+          <a href="assets/marstree.mp4">Pobierz film</a>.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADVANTAGE ============ -->
+  <section class="section section--dark" id="advantage">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker kicker--light">Przewaga nad konkurencją</span>
+        <h2>Wszystko w jednej,<br />autonomicznej jednostce.</h2>
+      </div>
+
+      <div class="advantage">
+        <div class="advantage__col reveal">
+          <h3>Konkurencja pośrednia</h3>
+          <ul class="cross-list">
+            <li>Systemy produkcji tlenu w bazach kosmicznych</li>
+            <li>Sztuczne biosfery i szklarnie marsjańskie</li>
+            <li>Generatory atmosfery</li>
+          </ul>
+          <p class="muted">Żadne z tych rozwiązań nie łączy wszystkich funkcji w jednej, autonomicznej jednostce.</p>
+        </div>
+
+        <div class="advantage__col reveal">
+          <h3>Dlaczego MarsTree wygrywa?</h3>
+          <ul class="check-list">
+            <li>Produkuje tlen i pochłania CO₂ jednocześnie</li>
+            <li>Zasilane w pełni energią słoneczną</li>
+            <li>Działa samodzielnie przez wiele lat</li>
+            <li>Aktywnie wspiera proces terraformacji</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MISSION / VISION / VALUES ============ -->
+  <section class="section" id="mission">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Misja, Wizja i Wartości</span>
+        <h2>Dlaczego to robimy.</h2>
+      </div>
+
+      <div class="mvv">
+        <article class="mvv__card reveal">
+          <span class="mvv__tag">🎯 Misja</span>
+          <p>Tworzyć warunki do życia ludzi poza Ziemią — zaczynając od jednego drzewa.</p>
+        </article>
+        <article class="mvv__card reveal">
+          <span class="mvv__tag">🌍 Wizja</span>
+          <p>Miliony MarsTree tworzą pierwsze zielone ekosystemy na Marsie.</p>
+        </article>
+        <article class="mvv__card mvv__card--wide reveal">
+          <span class="mvv__tag">💡 Wartości</span>
+          <p>Innowacyjność · Ekologia · Odpowiedzialność · Rozwój ludzkości</p>
+        </article>
+      </div>
+
+      <!-- RACE -->
+      <div class="race reveal">
+        <h3 class="race__title">Cele marki — Model RACE</h3>
+        <div class="race__grid">
+          <div class="race__item">
+            <span class="race__letter">R</span>
+            <h4>Reach</h4>
+            <p>Dotrzeć do społeczności kosmicznej i zdobyć rozpoznawalność marki.</p>
+          </div>
+          <div class="race__item">
+            <span class="race__letter">A</span>
+            <h4>Act</h4>
+            <p>Budować zainteresowanie technologią terraformacji.</p>
+          </div>
+          <div class="race__item">
+            <span class="race__letter">C</span>
+            <h4>Convert</h4>
+            <p>Pozyskać inwestorów, partnerów i zamówienia od kolonii.</p>
+          </div>
+          <div class="race__item">
+            <span class="race__letter">E</span>
+            <h4>Engage</h4>
+            <p>Budować społeczność „Pionierów Marsa" i informować o postępach.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUDIENCE ============ -->
+  <section class="section section--soft" id="audience">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Grupa docelowa</span>
+        <h2>Do kogo mówimy?</h2>
+      </div>
+
+      <div class="audience">
+        <article class="persona reveal">
+          <div class="persona__avatar">A</div>
+          <h3>Anna, 31 lat</h3>
+          <p class="persona__role">Inżynier kosmiczny pracująca przy projekcie kolonizacji Marsa.</p>
+          <p><strong>Potrzeby:</strong> bezpieczne środowisko, produkcja tlenu, rozwój kolonii.</p>
+          <p><strong>Obawy:</strong> ograniczone zasoby, wysokie koszty utrzymania bazy.</p>
+        </article>
+
+        <div class="audience__list">
+          <article class="aud-card reveal">
+            <h4>Przyszli koloniści Marsa</h4>
+            <p>Marzą o nowym domu dla ludzkości.</p>
+          </article>
+          <article class="aud-card reveal">
+            <h4>Agencje kosmiczne</h4>
+            <p>Szukają skalowalnych rozwiązań.</p>
+          </article>
+          <article class="aud-card reveal">
+            <h4>Firmy technologiczne</h4>
+            <p>Inwestują w przyszłość sektora space.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAMPAIGN ============ -->
+  <section class="section section--dark" id="campaign">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker kicker--light">Kampania</span>
+        <h2>„Pierwszy Oddech"</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal"><span class="timeline__num">1</span>
+          <div><h4>Scena 1</h4><p>Czerwony, pusty Mars — cisza i pustka.</p></div>
+        </li>
+        <li class="reveal"><span class="timeline__num">2</span>
+          <div><h4>Scena 2</h4><p>Pojawia się pierwsze MarsTree — iskra nadziei.</p></div>
+        </li>
+        <li class="reveal"><span class="timeline__num">3</span>
+          <div><h4>Scena 3</h4><p>Wokół rozrasta się zieleń — ekosystem żyje.</p></div>
+        </li>
+        <li class="reveal"><span class="timeline__num">4</span>
+          <div><h4>Scena 4</h4><p>Koloniści zdejmują hełmy — pierwszy oddech.</p></div>
+        </li>
+      </ol>
+
+      <blockquote class="pull-quote reveal">
+        „Pierwszy oddech na Marsie zaczyna się od jednego drzewa."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ COMMUNITY ============ -->
+  <section class="section" id="community">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Mars Pioneers</span>
+        <h2>Tworzymy nowy świat<br />od pierwszego oddechu.</h2>
+      </div>
+
+      <div class="community">
+        <article class="comm-card reveal">
+          <span class="comm-card__icon">🏙️</span>
+          <h4>Konkursy projektowe</h4>
+          <p>Projekty marsjańskich miast tworzone przez społeczność.</p>
+        </article>
+        <article class="comm-card reveal">
+          <span class="comm-card__icon">🛰️</span>
+          <h4>Webinary kosmiczne</h4>
+          <p>Spotkania z ekspertami terraformacji i inżynierii.</p>
+        </article>
+        <article class="comm-card reveal">
+          <span class="comm-card__icon">🗳️</span>
+          <h4>Głosowanie nad kolonią</h4>
+          <p>Pionierzy decydują o kierunkach rozwoju projektu.</p>
+        </article>
+        <article class="comm-card reveal">
+          <span class="comm-card__icon">#️⃣</span>
+          <h4>#MarsTreeChallenge</h4>
+          <p>Wyzwanie viralowe na TikToku — pustynia vs. zielona kolonia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOIN / NEWSLETTER ============ -->
+  <section class="join" id="join">
+    <div class="stars stars--dim" aria-hidden="true"></div>
+    <div class="container join__inner reveal">
+      <span class="eyebrow">Newsletter MarsTree</span>
+      <h2>Dołącz do Pionierów Marsa.</h2>
+      <p>🚀 Raport #01: 1000 aktywnych jednostek, produkcja tlenu +15%, nowa zielona strefa kolonii.
+        Otrzymuj regularne aktualizacje z pierwszej linii terraformacji.</p>
+
+      <form class="join__form" id="joinForm" novalidate>
+        <input type="email" id="email" name="email" required
+               placeholder="twoj@email.com" aria-label="Adres e-mail" />
+        <button type="submit" class="btn btn--primary">Zapisz się</button>
+      </form>
+      <p class="join__note" id="formNote" role="status"></p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/marstree-logo.jpeg" alt="MarsTree" class="footer__logo" width="130" />
+        <p>Jeden oddech bliżej nowego świata.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Stopka">
+        <a href="#idea">Idea</a>
+        <a href="#advantage">Przewaga</a>
+        <a href="#mission">Misja</a>
+        <a href="#campaign">Kampania</a>
+        <a href="#community">Społeczność</a>
+      </nav>
+      <p class="footer__copy">© 2026 MarsTree. Od czerwonej pustyni do zielonej planety.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
